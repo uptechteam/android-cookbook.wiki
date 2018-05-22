@@ -1,1 +1,1 @@
-[Architecture chapter](github.com/uptechteam/android-cookbook/Architecture.md)
+[a link](https://github.com/uptechteam/android-cookbook/blob/master/Architecture.md)
