@@ -1,1 +1,1 @@
-[a relative link](Architecture.md)
+[Architecture chapter](github.com/uptechteam/android-cookbook/Architecture.md)
