@@ -1,1 +1,1 @@
-[a relative link](android-cookbook/Architecture.md)
+[a relative link](Architecture.md)
